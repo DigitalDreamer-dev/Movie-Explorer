@@ -1,0 +1,39 @@
+.search-container{
+
+display:flex;
+
+justify-content:center;
+
+padding:35px;
+
+}
+
+.search-container input{
+
+width:700px;
+
+max-width:90%;
+
+padding:16px 25px;
+
+background:#202020;
+
+border:none;
+
+outline:none;
+
+border-radius:40px;
+
+color:white;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.search-container input:focus{
+
+box-shadow:0 0 18px #8b5cf6;
+
+}

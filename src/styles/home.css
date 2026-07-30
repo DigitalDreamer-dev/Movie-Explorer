@@ -1,0 +1,40 @@
+body{
+background:#111;
+}
+.error {
+  width: fit-content;
+  margin: 20px auto;
+  padding: 12px 20px;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.mood-search{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin:20px 0 40px;
+}
+
+.mood-search input{
+    width:350px;
+    padding:14px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+}
+
+.mood-search button{
+    padding:14px 22px;
+    border:none;
+    border-radius:10px;
+    background:#8b5cf6;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.mood-search button:hover{
+    background:#6d3fe0;
+}

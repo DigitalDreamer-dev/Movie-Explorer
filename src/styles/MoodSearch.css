@@ -1,0 +1,67 @@
+.mood-search-container {
+  text-align: center;
+  margin: 35px auto 50px;
+}
+
+.mood-search-container h2 {
+  color: white;
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.mood-search-container p {
+  color: #b5b5b5;
+  margin-bottom: 22px;
+}
+
+.mood-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.mood-search input {
+  width: 420px;
+  padding: 16px 22px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 50px;
+
+  background: #222;
+  color: white;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.mood-search input:hover,
+.mood-search input:focus {
+  background: #2d2d2d;
+  box-shadow: 0 0 20px rgba(139,92,246,.35);
+}
+
+.mood-search button {
+  padding: 16px 28px;
+
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  color: white;
+  font-weight: 600;
+
+  background: linear-gradient(135deg,#8b5cf6,#6d28d9);
+
+  transition: .3s;
+}
+
+.mood-search button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(139,92,246,.45);
+}
