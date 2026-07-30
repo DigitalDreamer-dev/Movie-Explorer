@@ -2,7 +2,7 @@
 
 JuzzWatch is a Netflix-inspired movie discovery web application built with React and Vite. Users can browse trending movies, search for any movie, get AI-powered movie recommendations based on their mood, and save favorite movies.
 
-Live website Link: movie-explorer-amkd.vercel.app
+Live website Link: https://movie-explorer-amkd.vercel.app/
 
 ## ✨ Features
 
