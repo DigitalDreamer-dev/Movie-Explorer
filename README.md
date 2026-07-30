@@ -35,7 +35,7 @@ npm run dev
 
 ## 📸 Screenshots
 
-![Home](./screenshots/home.png)
+![Home](./screenshots/landingpage.png)
 
 ## 👩‍💻 Author
 
